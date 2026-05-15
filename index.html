@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petrichor Landscapes | Landscape Design & Construction | Hobart, Tasmania</title>
+  <meta name="description" content="Family-owned landscape design and construction in Hobart, Tasmania. From native gardens to outdoor living spaces, Petrichor Landscapes builds gardens that belong here. Get a free quote.">
+  <meta name="keywords" content="landscaping Hobart, landscape design Tasmania, landscaper Hobart, garden design Hobart, landscaping Tasmania, outdoor living Hobart, paving Hobart, garden construction Tasmania">
+  <meta property="og:title" content="Petrichor Landscapes | Landscape Design & Construction | Hobart, Tasmania">
+  <meta property="og:description" content="Family-owned landscape design and construction in Hobart and Southern Tasmania.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.petrichorlandscapes.com.au">
+  <link rel="canonical" href="https://www.petrichorlandscapes.com.au/">
+  <link href="https://fonts.cdnfonts.com/css/museo-500" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/museo-sans-500" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --green: #889063;
+      --black: #111;
+      --charcoal: #222;
+      --text: #333;
+      --text-mid: #666;
+      --text-light: #999;
+      --cream: #F6F5F0;
+      --white: #FDFCF9;
+      --pure-white: #FFF;
+      --border: #E0DDD5;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Museo Sans 500', 'Museo Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--text); background: var(--white);
+      font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Museo 500', 'Museo', Georgia, serif;
+      font-weight: 500; color: var(--black); line-height: 1.2;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+
+    /* HEADER */
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(253,252,249,0.96); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .hdr {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 32px; max-width: 1120px; margin: 0 auto; height: 68px;
+    }
+    .hdr-logo img { height: 44px; }
+    .hdr-nav { display: flex; align-items: center; gap: 32px; }
+    .hdr-nav a {
+      font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--text-mid); text-decoration: none;
+    }
+    .hdr-nav a:hover { color: var(--black); }
+    .hdr-nav a.hdr-cta, .hdr-nav a.hdr-cta:hover { color: var(--pure-white); }
+    .hdr-cta {
+      font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--pure-white); text-decoration: none;
+      background: var(--green); padding: 10px 24px;
+    }
+    .hdr-cta:hover { opacity: 0.9; }
+    .mob-toggle { display: none; background: none; border: none; cursor: pointer; padding: 6px; }
+    .mob-toggle span { display: block; width: 22px; height: 1.5px; background: var(--text); margin: 5px 0; }
+
+    /* HERO */
+    .hero {
+      margin-top: 68px; position: relative; overflow: hidden;
+      min-height: 88vh; display: flex; align-items: center;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: url('img/project-firepit.png') center/cover no-repeat;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: rgba(0,0,0,0.44);
+    }
+    .hero-inner {
+      position: relative; z-index: 2;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 80px 0;
+      text-align: center;
+    }
+    .hero-loc {
+      font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase;
+      color: rgba(255,255,255,0.7); margin-bottom: 18px; font-weight: 500;
+    }
+    .hero h1 {
+      font-size: clamp(2.6rem, 5vw, 3.8rem);
+      margin-bottom: 20px; line-height: 1.1; color: var(--pure-white); font-weight: 700;
+    }
+    .hero .blurb {
+      color: #ffffff; font-size: 1.1rem; font-weight: 500;
+      max-width: 600px; margin: 0 auto 28px; line-height: 1.55;
+    }
+    .hero-proof { display: flex; gap: 24px; flex-wrap: wrap; margin-bottom: 36px; justify-content: center; }
+    .hero-proof span {
+      display: flex; align-items: center; gap: 8px;
+      color: #ffffff; font-size: 0.8rem; letter-spacing: 0.03em; font-weight: 700;
+    }
+    .hero-proof span::before {
+      content: ''; width: 5px; height: 5px;
+      background: var(--green); border-radius: 50%;
+    }
+    .btn {
+      display: inline-block; font-family: inherit;
+      font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 15px 36px; border: none; cursor: pointer;
+      text-decoration: none; text-align: center; font-weight: 500;
+    }
+    .btn-green { background: var(--green); color: var(--pure-white); }
+    .btn-green:hover { opacity: 0.9; }
+    .btn-white { background: var(--pure-white); color: var(--black); }
+    .btn-white:hover { background: var(--cream); }
+    .btn-outline { background: transparent; color: var(--green); border: 1.5px solid var(--green); }
+    .btn-outline:hover { background: var(--green); color: var(--pure-white); }
+
+    /* FORM STYLES */
+    .fg { margin-bottom: 14px; }
+    .fg label {
+      display: block; font-size: 0.72rem; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--text-light);
+      margin-bottom: 5px; font-weight: 500;
+    }
+    .fg input, .fg select, .fg textarea {
+      width: 100%; padding: 11px 13px;
+      border: 1px solid var(--border); background: var(--white);
+      font-family: inherit; font-size: 0.92rem; color: var(--text);
+      outline: none;
+    }
+    .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--green); }
+    .fg textarea { resize: vertical; min-height: 56px; }
+    .fg-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+    /* PROOF BAR */
+    .proof-bar { background: var(--pure-white); padding: 26px 0; border-bottom: 1px solid var(--border); }
+    .proof-bar-inner {
+      display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; text-align: center;
+    }
+    .proof-bar-inner span {
+      font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-light);
+    }
+    .proof-bar-inner span strong { color: var(--text); }
+
+    /* SECTIONS */
+    .sec { padding: 88px 0; }
+    .sec-cream { background: var(--cream); }
+    .sec-white { background: var(--pure-white); }
+    .sec-green { background: var(--green); }
+
+    .sec-head { text-align: center; margin-bottom: 52px; }
+    .sec-head .tag {
+      font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--green); margin-bottom: 12px; font-weight: 500;
+    }
+    .sec-head h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 12px; }
+    .sec-head p { color: var(--text-mid); font-size: 1rem; max-width: 520px; margin: 0 auto; }
+    .sec-green .sec-head .tag { color: rgba(255,255,255,0.6); }
+    .sec-green .sec-head h2 { color: var(--pure-white); }
+    .sec-green .sec-head p { color: rgba(255,255,255,0.7); }
+
+    /* BENEFITS */
+    .benefits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+    .benefit { text-align: center; }
+    .benefit-line { width: 36px; height: 2px; background: rgba(255,255,255,0.3); margin: 0 auto 20px; }
+    .benefit h3 { font-size: 1.1rem; margin-bottom: 10px; color: var(--pure-white); }
+    .benefit p { color: rgba(255,255,255,0.72); font-size: 0.92rem; line-height: 1.7; }
+
+    /* PROJECTS */
+    .proj-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: 1fr 1fr; gap: 10px; height: 54vh;
+    }
+    .proj-item { position: relative; overflow: hidden; cursor: pointer; }
+    .proj-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* CONTENT BLOCKS */
+    .cb { display: grid; grid-template-columns: 1fr 1fr; gap: 52px; align-items: center; }
+    .cb.flip .cb-img { order: 2; }
+    .cb-img { overflow: hidden; aspect-ratio: 5/4; }
+    .cb-img img { width: 100%; height: 100%; object-fit: cover; }
+    .cb-text .tag {
+      font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--green); margin-bottom: 12px; font-weight: 500;
+    }
+    .cb-text h2 { font-size: clamp(1.6rem, 2.6vw, 2rem); margin-bottom: 16px; }
+    .cb-text p { color: var(--text-mid); margin-bottom: 13px; line-height: 1.75; }
+    .cb-text p strong { color: var(--text); }
+
+    /* STEPS */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+    .step { padding: 40px 32px; border-right: 1px solid rgba(255,255,255,0.15); }
+    .step:last-child { border-right: none; }
+    .step-n {
+      font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+      color: rgba(255,255,255,0.5); margin-bottom: 16px;
+    }
+    .step h3 { color: var(--pure-white); font-size: 1.1rem; margin-bottom: 10px; }
+    .step p { color: rgba(255,255,255,0.65); font-size: 0.9rem; line-height: 1.7; }
+
+    /* TESTIMONIALS */
+    .testis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+    .testi { border: 1px solid var(--border); padding: 28px 24px; background: var(--pure-white); }
+    .testi-stars { color: var(--green); font-size: 0.9rem; margin-bottom: 12px; letter-spacing: 2px; }
+    .testi p { font-style: italic; color: var(--text-mid); font-size: 0.92rem; line-height: 1.7; margin-bottom: 14px; }
+    .testi-who { font-size: 0.8rem; letter-spacing: 0.04em; color: var(--text); font-weight: 500; }
+
+    /* FAQ */
+    .faq-list { max-width: 680px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-q {
+      width: 100%; background: none; border: none; padding: 20px 0;
+      display: flex; justify-content: space-between; align-items: center;
+      cursor: pointer; text-align: left;
+      font-family: 'Museo 500', 'Museo', Georgia, serif;
+      font-size: 1rem; color: var(--text);
+    }
+    .faq-q::after { content: '+'; font-size: 1.2rem; color: var(--green); flex-shrink: 0; margin-left: 16px; }
+    .faq-item.open .faq-q::after { content: '\2212'; }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+    .faq-a-inner { padding: 0 0 20px; color: var(--text-mid); font-size: 0.92rem; line-height: 1.7; }
+    .faq-item.open .faq-a { max-height: 300px; }
+
+    /* CONTACT */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 52px; align-items: start; }
+    .contact-info h3 { font-size: 1.5rem; margin-bottom: 12px; }
+    .contact-info > p { color: var(--text-mid); margin-bottom: 28px; line-height: 1.7; }
+    .ci { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 20px; }
+    .ci-icon {
+      width: 38px; height: 38px; background: var(--green);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .ci-icon svg { color: var(--pure-white); }
+    .ci-text h4 { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 2px; font-weight: 500; font-family: inherit; }
+    .ci-text p { font-size: 0.9rem; color: var(--text-mid); }
+    .ci-text a { color: var(--text); text-decoration: none; }
+    .ci-text a:hover { text-decoration: underline; }
+
+    .contact-form { background: var(--cream); border: 1px solid var(--border); padding: 32px 28px; }
+    .contact-form h3 { font-size: 1.15rem; margin-bottom: 3px; }
+    .contact-form .fsub { font-size: 0.85rem; color: var(--text-mid); margin-bottom: 22px; }
+
+    /* 2-STEP FORM */
+    .form-step { display: none; }
+    .form-step.active { display: block; }
+    .form-progress { display: flex; gap: 8px; margin-bottom: 22px; }
+    .form-progress-dot {
+      height: 3px; flex: 1; background: var(--border); border-radius: 2px;
+    }
+    .form-progress-dot.active { background: var(--green); }
+    .form-nav { display: flex; gap: 10px; margin-top: 6px; }
+    .form-nav .btn { flex: 1; }
+    .btn-back {
+      display: inline-block; font-family: inherit;
+      font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 15px 28px; border: 1px solid var(--border); cursor: pointer;
+      text-align: center; font-weight: 500; background: var(--pure-white); color: var(--text);
+    }
+    .btn-back:hover { background: var(--cream); }
+
+    /* FOOTER */
+    footer { background: var(--charcoal); color: rgba(255,255,255,0.5); padding: 52px 0 24px; }
+    .ftr { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 36px; margin-bottom: 36px; }
+    .ftr-brand img { height: 36px; margin-bottom: 12px; }
+    .ftr-brand p { font-size: 0.85rem; line-height: 1.7; max-width: 300px; }
+    .ftr-col h4 { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.7); margin-bottom: 16px; }
+    .ftr-col a { display: block; color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.85rem; margin-bottom: 8px; }
+    .ftr-col a:hover { color: var(--pure-white); }
+    .ftr-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 18px; display: flex; justify-content: space-between; font-size: 0.75rem; }
+
+    /* LIGHTBOX */
+    .lb { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,0.9); align-items: center; justify-content: center; cursor: pointer; }
+    .lb.on { display: flex; }
+    .lb img { max-width: 90vw; max-height: 90vh; object-fit: contain; }
+    .lb-x { position: absolute; top: 20px; right: 24px; background: none; border: none; color: white; font-size: 2rem; cursor: pointer; }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .hero-inner { max-width: 100%; }
+      .proj-grid { height: 50vh; }
+      .cb { grid-template-columns: 1fr; gap: 28px; }
+      .cb.flip .cb-img { order: 0; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .ftr { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .hdr-nav { display: none; }
+      .hdr-nav.open {
+        display: flex; flex-direction: column;
+        position: absolute; top: 100%; left: 0; right: 0;
+        background: var(--pure-white); padding: 20px 32px; gap: 14px;
+        border-bottom: 1px solid var(--border);
+      }
+      .mob-toggle { display: block; }
+      .hero { min-height: 70vh; }
+      .hero-inner { padding: 48px 0 56px; }
+      .hero h1 { font-size: 1.6rem; }
+      .hero .blurb { font-size: 0.85rem; }
+      .hero-loc { font-size: 0.65rem; }
+      .hero-proof { display: none; }
+      .fg-row { grid-template-columns: 1fr; }
+      .benefits { grid-template-columns: 1fr; gap: 32px; }
+      .proj-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; height: auto; }
+      .proj-item:nth-child(n+5) { display: none; }
+      .steps { grid-template-columns: 1fr; }
+      .step { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.15); padding: 28px 0; }
+      .step:last-child { border-bottom: none; }
+      .testis { grid-template-columns: 1fr; }
+      .sec { padding: 56px 0; }
+      .ftr { grid-template-columns: 1fr; }
+      .ftr-bottom { flex-direction: column; gap: 6px; text-align: center; }
+      .proof-bar-inner { gap: 20px; }
+      .form-nav { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="hdr">
+    <a href="/" class="hdr-logo"><img src="img/logo.png" alt="Petrichor Landscapes"></a>
+    <nav class="hdr-nav" id="nav">
+      <a href="#work">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="hdr-cta">Get a Quote</a>
+    </nav>
+    <button class="mob-toggle" id="mobBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <p class="hero-loc">Hobart &amp; Southern Tasmania</p>
+      <h1>Your Outdoor Space,<br>Done Properly</h1>
+      <p class="blurb">We're a family-run landscaping crew based in Hobart. We design and build gardens, outdoor living areas, and everything in between — from first sketch to final plant.</p>
+      <div class="hero-proof">
+        <span>Free on-site quotes</span>
+        <span>Fully insured</span>
+        <span>One team, start to finish</span>
+      </div>
+      <a href="#contact" class="btn btn-green">Get a Free Quote</a>
+    </div>
+  </div>
+</section>
+
+<div class="proof-bar">
+  <div class="wrap">
+    <div class="proof-bar-inner">
+      <span><strong>100+</strong> projects completed</span>
+      <span><strong>Design</strong> &amp; full construction</span>
+      <span><strong>Family</strong> owned &amp; operated</span>
+      <span><strong>Hobart</strong> &amp; Southern Tas</span>
+    </div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<section class="sec sec-green">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag">Why Petrichor</p>
+      <h2>We Do Things a Bit Differently</h2>
+    </div>
+    <div class="benefits">
+      <div class="benefit">
+        <div class="benefit-line"></div>
+        <h3>We Listen First</h3>
+        <p>Every site's different. We come out, walk the space with you, and figure out what actually makes sense before anyone picks up a shovel.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-line"></div>
+        <h3>One Crew, Whole Job</h3>
+        <p>No subcontractors disappearing on you. Bevan and the team handle design, earthworks, construction, and planting. One point of contact the whole way through.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-line"></div>
+        <h3>Built for Tassie</h3>
+        <p>We pick materials and plants that handle Southern Tasmania's weather. No point putting in something that looks great for six months then falls apart.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="sec sec-white" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag">Recent Work</p>
+      <h2>Projects Around Hobart</h2>
+      <p>A few recent jobs. Every one's different — that's the whole point.</p>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-item" onclick="openLB(this)"><img src="img/project-garden-aerial.png" alt="Full backyard landscape with circular corten beds and gravel paths in Hobart" loading="lazy"></div>
+      <div class="proj-item" onclick="openLB(this)"><img src="img/project-moss-garden.png" alt="Moss garden with natural boulder feature, Hobart" loading="lazy"></div>
+      <div class="proj-item" onclick="openLB(this)"><img src="img/project-firepit.png" alt="Gabion bench seating and fire pit, Tasmania" loading="lazy"></div>
+      <div class="proj-item" onclick="openLB(this)"><img src="img/project-patio-seating.png" alt="Composite bench seating with paver courtyard" loading="lazy"></div>
+      <div class="proj-item" onclick="openLB(this)"><img src="img/project-crazy-paving.png" alt="Crazy paving with corten edging and native planting" loading="lazy"></div>
+      <div class="proj-item" onclick="openLB(this)"><img src="img/project-corten-entry.png" alt="Corten planter with merbau screen and recycled brick" loading="lazy"></div>
+      <div class="proj-item" onclick="openLB(this)"><img src="img/project-planting.png" alt="Garden bed with corten steel edging and native planting" loading="lazy"></div>
+      <div class="proj-item" onclick="openLB(this)"><img src="img/project-shed.png" alt="Custom timber tool shed with shelving" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- FWAH
+ 
+
+
+
+-->
+
+<!-- WHAT WE BUILD -->
+<section class="sec sec-white">
+  <div class="wrap">
+    <div class="cb flip">
+      <div class="cb-img"><img src="img/project-shed.png" alt="Custom timber garden shed" loading="lazy"></div>
+      <div class="cb-text">
+        <p class="tag">What We Build</p>
+        <h2>The Full Picture</h2>
+        <p>Paving, retaining walls, garden beds, decking, fire pits, screening, sheds — we handle every part of the build. Hard landscaping and soft landscaping, all under one roof.</p>
+        <p>We use materials that suit the job: <strong>corten steel</strong> for clean lines, <strong>natural stone</strong> for character, <strong>hardwood timber</strong> for warmth, <strong>recycled brick</strong> when it fits the house. Every choice is made for that specific site.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec sec-green">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag">How It Works</p>
+      <h2>Three Steps. No Runaround.</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <p class="step-n">Step One</p>
+        <h3>Site Visit</h3>
+        <p>We come out, walk the space, have a chat about what you're after and what your budget looks like. No pressure, no commitment.</p>
+      </div>
+      <div class="step">
+        <p class="step-n">Step Two</p>
+        <h3>Plan &amp; Quote</h3>
+        <p>We put together a clear plan and a straight-up quote. You'll know exactly what you're getting and what it costs before anything starts.</p>
+      </div>
+      <div class="step">
+        <p class="step-n">Step Three</p>
+        <h3>Build &amp; Handover</h3>
+        <p>We handle everything on-site. Earthworks, construction, planting, cleanup. You get a finished space, not a half-done project.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec sec-cream">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag">What People Say</p>
+      <h2>From Our Clients</h2>
+    </div>
+    <div class="testis">
+      <div class="testi">
+        <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Bevan and the team completely transformed our backyard. They listened to what we wanted and delivered something even better than we imagined. Couldn't recommend them enough."</p>
+        <span class="testi-who">— Sarah &amp; Mark, Sandy Bay</span>
+      </div>
+      <div class="testi">
+        <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"Really happy with the work. They were reliable, tidy, and the finished garden looks incredible. Nice to deal with a local crew who actually care about what they're doing."</p>
+        <span class="testi-who">— James, Kingston</span>
+      </div>
+      <div class="testi">
+        <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>"From the crazy paving through to the planting, every detail was thought through. Bevan kept us in the loop the entire time. The garden's exactly what we were hoping for."</p>
+        <span class="testi-who">— Diane, Howrah</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sec-white" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="tag">Common Questions</p>
+      <h2>FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How much does landscaping cost?</button><div class="faq-a"><div class="faq-a-inner">It depends on the scope — a small courtyard is very different from a full backyard transformation. We'll give you a clear, itemised quote after the site visit. Most of our residential projects sit between $15,000 and $80,000.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">What areas do you service?</button><div class="faq-a"><div class="faq-a-inner">Greater Hobart and Southern Tasmania — Sandy Bay, Kingston, Howrah, Bellerive, Taroona, South Hobart, Blackmans Bay, and beyond. If you're not sure whether we cover your area, just ask.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">How long does a typical project take?</button><div class="faq-a"><div class="faq-a-inner">Smaller jobs might take a week or two. Larger full-garden builds usually run 4–8 weeks depending on complexity, weather, and material lead times. We'll give you a realistic timeline upfront.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do you do the design as well?</button><div class="faq-a"><div class="faq-a-inner">Yes — concept through to completion. If you already have a landscape plan from a designer, we're happy to work from that too.</div></div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)">Do I need to be home during the build?</button><div class="faq-a"><div class="faq-a-inner">Not at all. Most clients are at work during the day. We'll keep you updated and flag anything that needs a decision. You'll have Bevan's number if you need to check in.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT — 2-STEP FORM -->
+<section class="sec sec-cream" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Let's Talk About Your Space</h3>
+        <p>Whether you've got a clear plan or just a vague idea, we're happy to chat. Fill in the form, call, or email — whatever suits.</p>
+        <div class="ci">
+          <div class="ci-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.81.36 1.6.69 2.36a2 2 0 01-.45 2.11L8.09 9.44a16 16 0 006.47 6.47l1.27-1.27a2 2 0 012.11-.45c.76.33 1.55.56 2.36.69a2 2 0 011.72 2.01z"/></svg></div>
+          <div class="ci-text"><h4>Phone</h4><p><a href="tel:0477322650">0477 322 650</a></p></div>
+        </div>
+        <div class="ci">
+          <div class="ci-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div class="ci-text"><h4>Email</h4><p><a href="mailto:bevan@petrichorlandscapes.com.au">bevan@petrichorlandscapes.com.au</a></p></div>
+        </div>
+        <div class="ci">
+          <div class="ci-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="ci-text"><h4>Service Area</h4><p>Hobart &amp; Southern Tasmania</p></div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" onsubmit="return submitContact(event)">
+        <h3>Project Details</h3>
+        <p class="fsub">The more you can tell us, the more useful our quote will be.</p>
+        <div class="form-progress"><div class="form-progress-dot active" id="dot1"></div><div class="form-progress-dot" id="dot2"></div></div>
+
+        <!-- STEP 1 -->
+        <div class="form-step active" id="step1">
+          <div class="fg-row">
+            <div class="fg"><label for="c-fn">First Name</label><input type="text" id="c-fn" name="first" required></div>
+            <div class="fg"><label for="c-ln">Last Name</label><input type="text" id="c-ln" name="last" required></div>
+          </div>
+          <div class="fg-row">
+            <div class="fg"><label for="c-em">Email</label><input type="email" id="c-em" name="email" required></div>
+            <div class="fg"><label for="c-ph">Phone</label><input type="tel" id="c-ph" name="phone" required></div>
+          </div>
+          <div class="fg"><label for="c-sub">Suburb</label><input type="text" id="c-sub" name="suburb" placeholder="e.g. Sandy Bay, Kingston"></div>
+          <div class="form-nav">
+            <button type="button" class="btn btn-green" style="flex:1;" onclick="goStep(2)">Next</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="form-step" id="step2">
+          <div class="fg">
+            <label for="c-svc">Type of Job</label>
+            <select id="c-svc" name="service" required><option value="" disabled selected>What are you after?</option><option>Full garden design &amp; build</option><option>Paving &amp; hardscaping</option><option>Planting &amp; garden beds</option><option>Outdoor living (fire pits, decking, etc.)</option><option>Retaining walls &amp; edging</option><option>Screens &amp; structures</option><option>Something else</option></select>
+          </div>
+          <div class="fg-row">
+            <div class="fg"><label for="c-bud">Budget (optional)</label><select id="c-bud" name="budget"><option value="">Prefer not to say</option><option>Under $10k</option><option>$10k – $25k</option><option>$25k – $50k</option><option>$50k – $100k</option><option>$100k+</option></select></div>
+            <div class="fg"><label for="c-when">Timeframe</label><select id="c-when" name="timeline"><option value="">No rush</option><option>ASAP</option><option>1–3 months</option><option>3–6 months</option><option>Just planning</option></select></div>
+          </div>
+          <div class="fg"><label for="c-det">Tell Us About the Project</label><textarea id="c-det" name="details" rows="4" placeholder="What are you hoping to achieve? Any styles, materials, or ideas you like?" required></textarea></div>
+          <div class="fg"><label for="c-ref">How Did You Hear About Us?</label><select id="c-ref" name="referral"><option value="">Select...</option><option>Google</option><option>Word of mouth</option><option>Social media</option><option>Saw your work / drove past a job</option><option>Other</option></select></div>
+          <div class="form-nav">
+            <button type="button" class="btn-back" onclick="goStep(1)">Back</button>
+            <button type="submit" class="btn btn-green" style="flex:1;">Finish &amp; Send</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ftr">
+      <div class="ftr-brand">
+        <img src="img/logo.png" alt="Petrichor Landscapes">
+        <p>Family-owned landscape design and construction in Hobart. Outdoor spaces that are considered, well-crafted, and built to last.</p>
+      </div>
+      <div class="ftr-col">
+        <h4>Services</h4>
+        <a href="#work">Garden Design &amp; Build</a>
+        <a href="#work">Paving &amp; Hardscaping</a>
+        <a href="#work">Retaining Walls</a>
+        <a href="#work">Outdoor Living</a>
+        <a href="#work">Planting</a>
+      </div>
+      <div class="ftr-col">
+        <h4>Contact</h4>
+        <a href="tel:0477322650">0477 322 650</a>
+        <a href="mailto:bevan@petrichorlandscapes.com.au">bevan@petrichorlandscapes.com.au</a>
+        <a href="#contact">Get a Free Quote</a>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <span>&copy; 2026 Petrichor Landscapes</span>
+      <span>Hobart &amp; Southern Tasmania</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" onclick="closeLB()"><button class="lb-x" aria-label="Close">&times;</button><img src="" alt="" id="lbImg"></div>
+
+<script>
+document.getElementById('mobBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('.hdr-nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+function openLB(el){var i=el.querySelector('img');document.getElementById('lbImg').src=i.src;document.getElementById('lb').classList.add('on');document.body.style.overflow='hidden'}
+function closeLB(){document.getElementById('lb').classList.remove('on');document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLB()});
+function toggleFaq(b){var it=b.parentElement;document.querySelectorAll('.faq-item').forEach(i=>{if(i!==it)i.classList.remove('open')});it.classList.toggle('open')}
+
+// 2-step form
+function goStep(n){
+  // validate step 1 before advancing
+  if(n===2){
+    var s1=document.getElementById('step1');
+    var inputs=s1.querySelectorAll('input[required]');
+    for(var i=0;i<inputs.length;i++){if(!inputs[i].value.trim()){inputs[i].focus();return}}
+  }
+  document.getElementById('step1').classList.toggle('active',n===1);
+  document.getElementById('step2').classList.toggle('active',n===2);
+  document.getElementById('dot1').classList.toggle('active',n>=1);
+  document.getElementById('dot2').classList.toggle('active',n>=2);
+}
+function submitContact(e){
+  e.preventDefault();
+  var f=e.target,b=f.querySelector('button[type="submit"]'),o=b.innerHTML;
+  b.innerHTML="Sent — we'll be in touch";b.disabled=true;b.style.opacity='0.7';
+  f.reset();goStep(1);
+  setTimeout(()=>{b.innerHTML=o;b.disabled=false;b.style.opacity=''},4000);
+  return false;
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(this.getAttribute('href'));if(t)window.scrollTo({top:t.getBoundingClientRect().top+window.pageYOffset-72,behavior:'smooth'})}));
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Petrichor Landscapes","description":"Family-owned landscape design and construction in Hobart, Tasmania.","url":"https://www.petrichorlandscapes.com.au","telephone":"+61477322650","email":"bevan@petrichorlandscapes.com.au","address":{"@type":"PostalAddress","addressLocality":"Hobart","addressRegion":"TAS","addressCountry":"AU"},"areaServed":{"@type":"GeoCircle","geoMidpoint":{"@type":"GeoCoordinates","latitude":-42.8821,"longitude":147.3272},"geoRadius":"80000"},"priceRange":"$$-$$$"}</script>
+</body>
+</html>
